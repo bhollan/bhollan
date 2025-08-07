@@ -2,8 +2,9 @@
 
 I've done a lot of different things (yes, this is my place to brag. What of it?):
  - Electrical Engineering
- - Conducted over 1,500 SWE Interviews
+ - Conducted over 1,900 SWE Interviews
  - Data Scientist
+ - Government regulator
 
 
 
