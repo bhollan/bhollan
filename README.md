@@ -1,8 +1,8 @@
 ### Hi there 👋
 
-I've done a lot of different things (yes, this is my place to brag. What of it?):
+I've done a lot of different things (yes, this is my place to brag. So?):
  - Electrical Engineering
- - Conducted over 1,900 SWE Interviews
+ - Conducted over 2,000 SWE Interviews
  - Data Scientist
  - Government regulator
 
